@@ -1,0 +1,29 @@
+{
+  "name": "bhavishya-file-search",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal file search for macOS: typo-tolerant name search with a local React dashboard.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "bin": {
+    "bhavishya-file-search": "bin/cli.js"
+  },
+  "scripts": {
+    "setup": "npm install && npm run build && npm run install-cli",
+    "build": "vite build",
+    "dev": "vite",
+    "server": "node --disable-warning=ExperimentalWarning server/index.js",
+    "install-cli": "node scripts/install.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
+  }
+}

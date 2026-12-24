@@ -1,0 +1,17 @@
+{
+  "port": 47821,
+  "idleMinutes": 30,
+  "roots": ["~"],
+  "includeHidden": false,
+  "excludeNames": [
+    "node_modules",
+    "__pycache__",
+    "site-packages",
+    "venv",
+    "Pods",
+    "DerivedData",
+    "bower_components"
+  ],
+  "excludePaths": ["~/Library", "~/postgres-data", "~/Work/mysql-data"],
+  "downloadFolders": ["~/Downloads", "~/Desktop"]
+}
